@@ -14,8 +14,8 @@ I created this app from the fact that there is no need to remember JSON's or api
 ## Features
 
 * OAuth is used to login to a salesforce org.
-* Once the user is logged in, list of platform events available in the org is listed.
-* Upon clicking on any platform event, it starts listening which shows up in the message broker component. User can also fill in data of that PE and click save to publish the event. Each field has the label and hint in sequence a) Required b) Datatype c) Length. Any business process which creates a platform event message, salesforce application sends 2 acknowledgements, they are as follows.
+* Once the user is logged in, platform events available in the org is listed.
+* Upon clicking on any platform event, it starts listening which shows up in the message broker component. User can also fill in data for that PE and click save to publish the event. Each field has the label and hint, in sequence a) Required b) Datatype c) Length. Any business process which creates a platform event message, salesforce application sends 2 acknowledgements, they are as follows.
 
 First Acknowledgement:
 
