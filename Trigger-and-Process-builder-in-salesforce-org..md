@@ -49,8 +49,7 @@
                             FirstName = newLead.First_Name__c,
                             LastName = newLead.Last_Name__c)
                     );
-    }
-    
+    }    
     //save the result in database.
     Database.SaveResult[] srList = Database.insert(newLeads, false);
     // Iterate through each returned result
@@ -66,7 +65,7 @@
             }
                 
         }
-    }
+    }    
 }`
 
    * Click on the above platform event in the sfdc-event-app. Fill in all the details and click Save.
