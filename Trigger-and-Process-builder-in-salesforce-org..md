@@ -1,4 +1,4 @@
-## * Salesforce is the publisher and the sfdc-event-app is the listener.
+## * Salesforce is the publisher and sfdc-event-app is the listener.
 
 ### Use case 1: Whenever an asset Status is "Obsolete" publish an event using process builder.
 
@@ -36,7 +36,6 @@
    * Create a trigger in salesforce on the platform event object after insert.
 
 `trigger GenerateLeadFromExternalSystem on Lead_Generation_Bus__e (after insert) {
-
     List<Lead> newLeads = new List<Lead>();
     integer counter = 0;
     for(Lead_Generation_Bus__e newLead : trigger.new){
@@ -68,7 +67,6 @@
                 
         }
     }
-    
 }`
 
    * Click on the above platform event in the sfdc-event-app. Fill in all the details and click Save.
