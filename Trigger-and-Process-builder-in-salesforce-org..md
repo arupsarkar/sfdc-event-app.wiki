@@ -1,6 +1,6 @@
 ## * Salesforce is the publisher and the sfdc-event-app is the listener.
 
-# Use case: Whenever an asset Status is "Obsolete" publish an event using process builder.
+### Use case: Whenever an asset Status is "Obsolete" publish an event using process builder.
 
    * Login to the sfdc-event-app and click on the platform event which will be utilized by salesforce to publish an event. Clear the message broker component.
 
