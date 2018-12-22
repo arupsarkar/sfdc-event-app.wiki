@@ -26,7 +26,7 @@
 
 ![Message broker](https://s3.amazonaws.com/sfdc-event-app/salesforce/Screen+Shot+2018-12-21+at+9.58.33+PM.png)
 
-_## * Salesforce is the listener and the sfdc-event-app is the publisher._
+## * _Salesforce is the listener and the sfdc-event-app is the publisher._
 ### Use case 2: Create a lead in sfdc-event-app, it will create a lead record in salesforce.
 
    * Create a platform event which will will be utilized by the sfdc-event-app to publish a message and create the lead.
