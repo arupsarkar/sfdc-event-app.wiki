@@ -31,7 +31,7 @@
 
    * Create a platform event which will will be utilized by the sfdc-event-app to publish a message and create the lead.
 
-![Lead Platform Event ](https://s3.amazonaws.com/sfdc-event-app/salesforce/Screen+Shot+2018-12-21+at+9.58.33+PM.png) 
+![Lead Platform Event](https://s3.amazonaws.com/sfdc-event-app/salesforce/Screen+Shot+2018-12-21+at+10.12.14+PM.png)
 
    * Create a trigger in salesforce on the platform event object after insert.
 
