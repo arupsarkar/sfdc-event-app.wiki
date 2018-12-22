@@ -1,4 +1,4 @@
-# * Salesforce is the publisher and the sfdc-event-app is the listener.
+## * Salesforce is the publisher and the sfdc-event-app is the listener.
 
 # Use case: Whenever an asset Status is "Obsolete" publish an event using process builder.
 
