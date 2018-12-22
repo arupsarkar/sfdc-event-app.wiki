@@ -71,7 +71,7 @@
 
    * Click on the above platform event in the sfdc-event-app. Fill in all the details and click Save.
 
-![Event Detail component.](https://s3.amazonaws.com/sfdc-event-app/salesforce/Screen+Shot+2018-12-21+at+9.58.33+PM.png)
+![Event detail component](https://s3.amazonaws.com/sfdc-event-app/salesforce/Screen+Shot+2018-12-21+at+10.15.18+PM.png)
 
    * If it is a success, then check the lead getting created in salesforce, also verify the message broker with the following message.
 
