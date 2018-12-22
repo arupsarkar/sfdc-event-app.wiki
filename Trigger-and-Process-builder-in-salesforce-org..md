@@ -36,6 +36,7 @@
    * Create a trigger in salesforce on the platform event object after insert.
 
 `trigger GenerateLeadFromExternalSystem on Lead_Generation_Bus__e (after insert) {
+
     List<Lead> newLeads = new List<Lead>();
     integer counter = 0;
     for(Lead_Generation_Bus__e newLead : trigger.new){
@@ -65,7 +66,7 @@
             }
                 
         }
-    }    
+    }
 }`
 
    * Click on the above platform event in the sfdc-event-app. Fill in all the details and click Save.
