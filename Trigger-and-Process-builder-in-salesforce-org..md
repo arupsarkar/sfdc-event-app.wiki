@@ -3,5 +3,6 @@
 
 ![Platform Event](s3://sfdc-event-app/salesforce/Screen Shot 2018-12-21 at 8.18.09 PM.png)
 
+![Platform Event Configuration](https://drive.google.com/file/d/1_8xvwuJAau-t0HlpiVbTkPEXsDhwpVmU/view?usp=sharing)
 
 
