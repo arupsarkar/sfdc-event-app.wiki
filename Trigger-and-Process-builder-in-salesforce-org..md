@@ -72,3 +72,11 @@
    * Click on the above platform event in the sfdc-event-app. Fill in all the details and click Save.
 
 ![Event Detail component.](https://s3.amazonaws.com/sfdc-event-app/salesforce/Screen+Shot+2018-12-21+at+9.58.33+PM.png)
+
+   * If it is a success, then check the lead getting created in salesforce, also verify the message broker with the following message.
+
+`{"id":"e01xx0000000001AAA","success":true,"errors":[]}`
+
+and
+
+`{"schema":"NAoixzdiMFifSpMIXf0Ouw","payload":{"CreatedById":"005f4000003PsbbAAC","CreatedDate":"2018-12-22T03:23:09Z","Mobile__c":"9991112345","First_Name__c":"John","Status__c":"Open - Not Contacted","Company__c":"Sigma Inc","Last_Name__c":"Smith","Email__c":"jsmith@gmail1234.com"},"event":{"replayId":24}}`
